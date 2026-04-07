@@ -1,0 +1,24 @@
+{
+    "geode": "5.5.3",
+    "gd": {
+        "win": "2.2081",
+        "mac": "2.2081",
+        "android": "2.2081",
+        "ios": "2.2081"
+    },
+    "version": "v1.0.0",
+    "id": "flip-color",
+    "name": "Flip Color",
+    "developer": "Zingblast",
+    "description": "A mod that flips colors to black and white in Geometry Dash.",
+    "logo": "logo.png",
+    "dependencies": [],
+    "settings": {
+        "enabled": {
+            "name": "Enabled",
+            "description": "Enable black and white mode",
+            "type": "bool",
+            "default": true
+        }
+    }
+}
